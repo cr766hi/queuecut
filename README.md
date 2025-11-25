@@ -1,73 +1,91 @@
-# Welcome to your Lovable project
+# QueueCut — Barbershop Queue Management App
 
-## Project info
+QueueCut adalah aplikasi manajemen antrian sederhana untuk barbershop yang masih menggunakan sistem antrian manual. Aplikasi ini membantu barber dan pelanggan memonitor antrian secara digital sehingga proses lebih efisien, rapi, dan terstruktur.
 
-**URL**: https://lovable.dev/projects/860098cd-da2f-4d70-b2ce-504a11e49331
+---
 
-## How can I edit this code?
+##  Problem Statement
 
-There are several ways of editing your application.
+Banyak barbershop masih menggunakan metode antrian manual seperti kertas, catatan, atau panggilan verbal. Hal ini menyebabkan:
 
-**Use Lovable**
+- Waktu tunggu tidak pasti  
+- Kerumunan pelanggan  
+- Tidak ada catatan pelanggan  
+- Alur kerja tidak efisien  
+- Sulit memantau antrian aktif  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/860098cd-da2f-4d70-b2ce-504a11e49331) and start prompting.
+QueueCut hadir untuk menyelesaikan masalah tersebut.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+##  Solution Overview
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+QueueCut menyediakan sistem antrian digital dengan fitur:
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- Tambah pelanggan ke daftar antrian  
+- Update status pelanggan (Waiting → In Service → Completed)  
+- Hapus antrian yang selesai  
+- UI modern dan responsif  
+- Data tersimpan rapi di MongoDB  
 
-Follow these steps:
+Aplikasi ini cocok untuk barbershop kecil hingga menengah yang membutuhkan sistem sederhana namun efektif.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+##  Tech Stack
 
-# Step 3: Install the necessary dependencies.
-npm i
+### **Frontend**
+- React (Vite)
+- React Router
+- Axios
+- TailwindCSS
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+### **Backend**
+- Node.js
+- Express.js
+- MongoDB + Mongoose
+- CORS
+- dotenv
+
+---
+
+## ✨ Features
+
+- ✏️ **Create** pelanggan untuk masuk ke antrian  
+- 📄 **Read** daftar antrian secara real-time  
+- 🔧 **Update** status pelanggan  
+- 🗑️ **Delete** antrian yang selesai  
+- 🔗 Integrasi full antara frontend dan backend  
+- 📦 REST API dengan Express  
+- 📱 UI responsif  
+
+---
+
+## ⚙️ Installation & Setup
+
+### **1. Clone Repository**
+```bash
+git clone https://github.com/cr766hi/queuecut.git
+cd queuecut
+```
+### **2. Clone Repository**
+```bash
+cd queuecut-frontend
+npm install
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/860098cd-da2f-4d70-b2ce-504a11e49331) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### **3. Install Backend**
+```bash
+cd queuecut-backend
+npm install
+npm run dev
+```
+### **4. Setup Environment Variables**
+```bash
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+### **5. Akses Aplikasi**
+```bash
+click link yang ada di terminal
+```
