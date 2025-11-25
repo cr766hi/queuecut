@@ -89,3 +89,27 @@ PORT=5000
 ```bash
 click link yang ada di terminal
 ```
+
+
+### Hasil Deploy (hanya front end)
+
+https://queuecut.vercel.app/login
+
+## Dokumentasi isi page
+### login page 
+<img width="937" height="804" alt="image" src="https://github.com/user-attachments/assets/d7bf042b-1ae9-482b-9a9b-80ecefb19ef6" />
+### membuat pesanan, di sebelah kanan atas bisa logout  
+<img width="1092" height="610" alt="image" src="https://github.com/user-attachments/assets/452270d9-9ad4-4ccb-997d-69764c140c8d" />
+### login sebagai admin(barber) dan menyelesaikan pesanan
+<img width="659" height="737" alt="image" src="https://github.com/user-attachments/assets/6a03b6dc-b978-4ead-91d6-0841d140386a" />
+### dashboard admin(terdapat pesanan yang dibuat oleh akun customer christiano)
+<img width="1156" height="416" alt="image" src="https://github.com/user-attachments/assets/71be71d1-f5d0-46d9-8df0-b43c3f4a94d5" />
+### dapat mengupdate status
+<img width="427" height="109" alt="image" src="https://github.com/user-attachments/assets/d5e47409-5207-4f92-8f6b-f017c719dad1" />
+### bisa mengupload model rambut 
+<img width="931" height="481" alt="image" src="https://github.com/user-attachments/assets/bb59857d-6346-456c-9113-a6083d9696d7" />
+### selesai
+<img width="1228" height="386" alt="image" src="https://github.com/user-attachments/assets/34bbaf49-30b3-44a8-9805-042d6a41901a" />
+
+
+
